@@ -1,0 +1,180 @@
+{
+  "_comment": "Symptom Translator vocabulary. Keyed by disease_id. Each entry maps (location, color_signature, shape_signature) combinations to a plain-language description string. Used by edm/symptom_translator.py. Expand during Week 1 dataset study.",
+
+  "tomato_early_blight": {
+    "description": "Dark brown necrotic lesions with concentric rings forming a target-like pattern, surrounded by a yellow chlorotic halo. Lesions are typically 1–2 cm in diameter.",
+    "primary_location": ["central", "margin_bottom"],
+    "color_signatures": ["brown_black", "yellow_halo"],
+    "shape_signatures": ["concentric_ring", "circular"],
+    "vocabulary": {
+      "central|brown_black|concentric_ring":  "Concentric-ring target lesion with brown-black necrotic centre detected in the interveinal zone of the leaf — consistent with Early Blight (Alternaria solani). The characteristic 'bullseye' ring pattern is a strong positive indicator.",
+      "margin_bottom|brown_black|concentric_ring": "Concentric-ring lesion detected near the leaf margin — consistent with Early Blight progressing from older, lower leaves. Ring structure is the key diagnostic feature.",
+      "central|yellow_halo|circular":         "Circular lesion with yellow halo detected centrally — the chlorotic border surrounding the necrotic zone is characteristic of Early Blight.",
+      "default":                              "Necrotic lesion with concentric ring patterning detected — morphology consistent with Early Blight (Alternaria solani)."
+    }
+  },
+
+  "tomato_late_blight": {
+    "description": "Large, irregular, water-soaked lesions that rapidly turn dark brown to black. No ring pattern. White sporulation visible on undersurface in high humidity.",
+    "primary_location": ["central", "margin_edge"],
+    "color_signatures": ["dark_brown", "water_soaked"],
+    "shape_signatures": ["irregular", "large_blotch"],
+    "vocabulary": {
+      "central|dark_brown|irregular":         "Large irregular dark-brown blotch without concentric rings detected in the interveinal zone — consistent with Late Blight (Phytophthora infestans). The absence of a ring pattern distinguishes it from Early Blight.",
+      "margin_edge|water_soaked|irregular":   "Water-soaked irregular lesion at the leaf margin — characteristic of Late Blight in early stages before necrosis develops. Rapid spread expected.",
+      "default":                              "Large irregular necrotic blotch detected — morphology and absence of ring structure consistent with Late Blight (Phytophthora infestans)."
+    }
+  },
+
+  "tomato_leaf_mold": {
+    "description": "Yellow spots on upper leaf surface with olive-green to brown velvety growth on the lower surface. No necrosis in early stages.",
+    "primary_location": ["central", "margin_top"],
+    "color_signatures": ["yellow_patch", "olive_green"],
+    "shape_signatures": ["diffuse", "irregular"],
+    "vocabulary": {
+      "central|yellow_patch|diffuse":         "Diffuse yellow discolouration in the interveinal zone of the upper leaf surface — typical of Leaf Mold (Passalora fulva) in early stages. Check underside for characteristic olive-green sporulation.",
+      "default":                              "Yellow to olive discolouration without sharp margins detected — consistent with Leaf Mold under high-humidity growing conditions."
+    }
+  },
+
+  "tomato_septoria_leaf_spot": {
+    "description": "Numerous small circular spots (3–5 mm) with dark brown borders, grey-white centres, and tiny dark pycnidia in the centre. Begin on lower leaves.",
+    "primary_location": ["margin_bottom", "central"],
+    "color_signatures": ["brown_black", "grey_white_centre"],
+    "shape_signatures": ["circular", "small_spot"],
+    "vocabulary": {
+      "margin_bottom|brown_black|circular":   "Multiple small circular lesions with dark borders detected on the lower leaf zone — consistent with Septoria Leaf Spot (Septoria lycopersici). The small lesion size and numerous spots are diagnostic.",
+      "central|grey_white_centre|circular":   "Small circular lesion with light-coloured centre surrounded by dark margin — the grey-white necrotic centre is characteristic of Septoria Leaf Spot.",
+      "default":                              "Numerous small circular spots with dark margins detected — consistent with Septoria Leaf Spot."
+    }
+  },
+
+  "tomato_bacterial_spot": {
+    "description": "Small, irregular, water-soaked spots that become dark brown-black and raised. May have yellow halo. Greasy appearance in early stages.",
+    "primary_location": ["central", "margin_edge"],
+    "color_signatures": ["dark_brown", "yellow_halo"],
+    "shape_signatures": ["irregular", "small_spot"],
+    "vocabulary": {
+      "central|dark_brown|irregular":         "Irregular dark-brown lesion with greasy appearance detected — consistent with Bacterial Spot (Xanthomonas). Bacterial lesions typically lack the concentric rings of fungal diseases.",
+      "default":                              "Small irregular dark lesion detected — morphology consistent with Bacterial Spot. No ring pattern; bacterial aetiology indicated."
+    }
+  },
+
+  "tomato_target_spot": {
+    "description": "Concentric ring lesions similar to Early Blight but with more irregular margins and lacking the distinct yellow halo. Can affect fruit.",
+    "primary_location": ["central", "margin_top"],
+    "color_signatures": ["brown_black"],
+    "shape_signatures": ["concentric_ring", "irregular"],
+    "vocabulary": {
+      "central|brown_black|concentric_ring":  "Concentric-ring lesion detected centrally — overlaps with Early Blight morphology. Target Spot lesions tend to have less distinct rings and no yellow halo; confidence in the ring pattern relative to halo presence drives the differential.",
+      "default":                              "Concentric-ring necrotic lesion without prominent yellow halo — consistent with Target Spot (Corynespora cassiicola)."
+    }
+  },
+
+  "tomato_spider_mites": {
+    "description": "Stippling/bronzing of leaf surface caused by mite feeding. Fine webbing on undersurface. Not a lesion-based disease — diffuse discolouration across large areas.",
+    "primary_location": ["central", "margin_top"],
+    "color_signatures": ["bronze_stippling", "yellow_patch"],
+    "shape_signatures": ["diffuse", "stippled"],
+    "vocabulary": {
+      "central|bronze_stippling|diffuse":     "Diffuse bronzing/stippling pattern detected across the leaf surface — consistent with Two-Spotted Spider Mite feeding damage. Unlike fungal lesions, no discrete necrotic spots; overall leaf discolouration is characteristic.",
+      "default":                              "Diffuse surface discolouration without discrete lesion margins — consistent with Spider Mite (Tetranychus urticae) feeding damage rather than a pathogenic infection."
+    }
+  },
+
+  "tomato_yellow_leaf_curl_virus": {
+    "description": "Upward curling of leaves with yellowing of leaf margins and interveinal areas. Severe stunting. Caused by a whitefly-transmitted begomovirus.",
+    "primary_location": ["margin_edge", "central"],
+    "color_signatures": ["yellow_patch", "pale_green"],
+    "shape_signatures": ["diffuse", "curl_distortion"],
+    "vocabulary": {
+      "margin_edge|yellow_patch|diffuse":     "Marginal yellowing and interveinal chlorosis detected — consistent with Yellow Leaf Curl Virus (TYLCV). Viral symptoms are diffuse and lack the discrete margins of fungal lesions.",
+      "default":                              "Diffuse interveinal yellowing detected — consistent with Tomato Yellow Leaf Curl Virus (begomovirus). Check for upward leaf curl and whitefly presence."
+    }
+  },
+
+  "tomato_mosaic_virus": {
+    "description": "Mosaic of light and dark green areas on leaf surface. Leaf distortion and stunting. Mechanically transmitted.",
+    "primary_location": ["central", "margin_top"],
+    "color_signatures": ["mosaic_green", "pale_green"],
+    "shape_signatures": ["diffuse", "mosaic_pattern"],
+    "vocabulary": {
+      "central|mosaic_green|diffuse":         "Light-dark green mosaic pattern detected across the leaf — consistent with Tomato Mosaic Virus (ToMV). The irregular alternating colour zones without discrete necrotic borders distinguish viral from fungal infections.",
+      "default":                              "Diffuse mosaic discolouration without discrete lesion boundaries — consistent with Tomato Mosaic Virus."
+    }
+  },
+
+  "tomato_healthy": {
+    "description": "No lesion regions detected above the activation threshold.",
+    "primary_location": [],
+    "color_signatures": ["uniform_green"],
+    "shape_signatures": [],
+    "vocabulary": {
+      "default": "No significant lesion regions detected above the activation threshold. The leaf appears healthy — uniform green colouration without discrete necrotic or chlorotic zones."
+    }
+  },
+
+  "corn_northern_leaf_blight": {
+    "description": "Long, cigar-shaped tan-grey lesions (2.5–15 cm) running parallel to leaf veins. Begin on lower leaves.",
+    "primary_location": ["central", "margin_bottom"],
+    "color_signatures": ["tan_grey"],
+    "shape_signatures": ["elongated", "irregular"],
+    "vocabulary": {
+      "central|tan_grey|elongated":           "Large elongated tan-grey lesion running parallel to leaf veins detected — consistent with Northern Leaf Blight (Exserohilum turcicum). The cigar-shaped morphology is a strong positive indicator.",
+      "default":                              "Large elongated lesion parallel to leaf veins — consistent with Northern Leaf Blight."
+    }
+  },
+
+  "corn_gray_leaf_spot": {
+    "description": "Rectangular, tan-grey lesions with distinct parallel margins following leaf veins. More angular and narrower than NLB lesions.",
+    "primary_location": ["central"],
+    "color_signatures": ["tan_grey"],
+    "shape_signatures": ["rectangular", "angular"],
+    "vocabulary": {
+      "central|tan_grey|rectangular":         "Rectangular angular lesion with margins constrained by leaf veins — consistent with Gray Leaf Spot (Cercospora zeae-maydis). The sharply delimited rectangular shape distinguishes it from the more tapered NLB lesion.",
+      "default":                              "Angular rectangular lesion following vein margins — consistent with Gray Leaf Spot."
+    }
+  },
+
+  "corn_common_rust": {
+    "description": "Cinnamon-brown to brick-red oval pustules scattered across both leaf surfaces. Powdery appearance when pustules are mature.",
+    "primary_location": ["central", "margin_edge"],
+    "color_signatures": ["orange_red"],
+    "shape_signatures": ["circular", "pustule"],
+    "vocabulary": {
+      "central|orange_red|circular":          "Orange-red oval pustules scattered across the leaf surface — consistent with Common Rust (Puccinia sorghi). The powdery rust-coloured eruptions on both leaf surfaces are diagnostic.",
+      "default":                              "Orange-red pustular lesions detected — consistent with Common Rust."
+    }
+  },
+
+  "corn_healthy": {
+    "description": "No lesion regions detected above the activation threshold.",
+    "primary_location": [],
+    "color_signatures": ["uniform_green"],
+    "shape_signatures": [],
+    "vocabulary": {
+      "default": "No significant lesion regions detected. Leaf appears healthy."
+    }
+  },
+
+  "pepper_bacterial_spot": {
+    "description": "Circular to irregular water-soaked spots that become dark brown-black with yellow halo. Can coalesce into large necrotic areas.",
+    "primary_location": ["central", "margin_edge"],
+    "color_signatures": ["dark_brown", "yellow_halo"],
+    "shape_signatures": ["circular", "irregular"],
+    "vocabulary": {
+      "central|dark_brown|circular":          "Dark circular lesion with yellow halo detected — consistent with Bacterial Spot (Xanthomonas). The water-soaked appearance in early stages and dark greasy centre are characteristic.",
+      "default":                              "Dark irregular lesion with yellow border — consistent with Bacterial Spot."
+    }
+  },
+
+  "pepper_healthy": {
+    "description": "No lesion regions detected above the activation threshold.",
+    "primary_location": [],
+    "color_signatures": ["uniform_green"],
+    "shape_signatures": [],
+    "vocabulary": {
+      "default": "No significant lesion regions detected. Leaf appears healthy."
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "demo1": {
+    "predicted_class": "tomato_early_blight",
+    "display_name": "Tomato Early Blight",
+    "confidence": 0.9134,
+    "top_k": [
+      {"disease_id": "tomato_early_blight",  "confidence": 0.9134},
+      {"disease_id": "tomato_target_spot",   "confidence": 0.0521},
+      {"disease_id": "tomato_late_blight",   "confidence": 0.0198}
+    ],
+    "heatmap_path": null,
+    "hot_regions": [
+      {"bbox": [112, 89, 94, 78], "centroid": [159, 128], "mean_activation": 0.871, "area_px": 7332},
+      {"bbox": [201, 155, 62, 54], "centroid": [232, 182], "mean_activation": 0.643, "area_px": 3348}
+    ],
+    "symptom_description": "Concentric-ring target lesion with brown-black necrotic centre detected in the interveinal zone of the leaf — consistent with Early Blight (Alternaria solani). The characteristic 'bullseye' ring pattern is a strong positive indicator.",
+    "differential_reasoning": "The runner-up was Tomato Target Spot (5.2%). The yellow halo around the lesion is present — consistent with Early Blight over Target Spot.",
+    "treatment": {
+      "display_name": "Tomato Early Blight",
+      "pathogen": "Alternaria solani (fungus)",
+      "treatment": "Apply copper-based fungicide (copper oxychloride 50 WP @ 3 g/L) or mancozeb 75 WP @ 2 g/L at 10-day intervals. Rotate with chlorothalonil. Begin at first symptom appearance.",
+      "cultural_practice": "Remove and destroy infected lower leaves. Ensure adequate plant spacing for air circulation. Avoid overhead irrigation; use drip irrigation where possible. Rotate tomato with non-solanaceous crops for at least 2 years.",
+      "notes": "Targets older/lower leaves first. Concentric ring lesions with yellow halo are diagnostic. High humidity and warm temperatures (24–29°C) favour spread."
+    },
+    "confidence_flag": null,
+    "_source": "precomputed_demo"
+  },
+
+  "demo2": {
+    "predicted_class": "corn_northern_leaf_blight",
+    "display_name": "Corn Northern Leaf Blight",
+    "confidence": 0.8247,
+    "top_k": [
+      {"disease_id": "corn_northern_leaf_blight", "confidence": 0.8247},
+      {"disease_id": "corn_gray_leaf_spot",       "confidence": 0.1388},
+      {"disease_id": "corn_healthy",              "confidence": 0.0241}
+    ],
+    "heatmap_path": null,
+    "hot_regions": [
+      {"bbox": [68, 44, 198, 62], "centroid": [167, 75], "mean_activation": 0.912, "area_px": 12276},
+      {"bbox": [80, 130, 142, 48], "centroid": [151, 154], "mean_activation": 0.701, "area_px": 6816}
+    ],
+    "symptom_description": "Large elongated tan-grey lesion running parallel to leaf veins detected — consistent with Northern Leaf Blight (Exserohilum turcicum). The cigar-shaped morphology is a strong positive indicator.",
+    "differential_reasoning": "Gray Leaf Spot was the runner-up (13.9%). The elongated lesion with tapered ends and irregular margins — consistent with Northern Leaf Blight. Gray Leaf Spot produces rectangular lesions with strictly parallel, vein-constrained margins.",
+    "treatment": {
+      "display_name": "Corn Northern Leaf Blight",
+      "pathogen": "Setosphaeria turcica / Exserohilum turcicum (fungus)",
+      "treatment": "Propiconazole or azoxystrobin at VT/R1 growth stage if disease pressure is high. Economic threshold: >50% of plants showing symptoms before tasselling.",
+      "cultural_practice": "Plant resistant hybrids. Crop rotation with non-host crops. Bury or remove infected crop residue after harvest. Avoid continuous maize cultivation.",
+      "notes": "Long, cigar-shaped grey-green to tan lesions (2.5–15 cm) running parallel to leaf veins. Begins on lower leaves. Cool, moist conditions (18–27°C) favour disease."
+    },
+    "confidence_flag": null,
+    "_source": "precomputed_demo"
+  },
+
+  "demo3": {
+    "predicted_class": "pepper_bacterial_spot",
+    "display_name": "Pepper Bacterial Spot",
+    "confidence": 0.6781,
+    "top_k": [
+      {"disease_id": "pepper_bacterial_spot",   "confidence": 0.6781},
+      {"disease_id": "tomato_bacterial_spot",   "confidence": 0.2134},
+      {"disease_id": "pepper_healthy",          "confidence": 0.0612}
+    ],
+    "heatmap_path": null,
+    "hot_regions": [
+      {"bbox": [88, 72, 56, 48], "centroid": [116, 96], "mean_activation": 0.744, "area_px": 2688},
+      {"bbox": [145, 120, 44, 38], "centroid": [167, 139], "mean_activation": 0.611, "area_px": 1672}
+    ],
+    "symptom_description": "Dark circular lesion with yellow halo detected — consistent with Bacterial Spot (Xanthomonas). The water-soaked appearance in early stages and dark greasy centre are characteristic.",
+    "differential_reasoning": "Close call (67.8% vs 21.3% for Tomato Bacterial Spot): Bacterial spot lesion detected — crop identity (leaf shape, surface texture) is the primary differentiator between these two closely related diseases. The key distinguishing feature is the host identity (crop type).",
+    "treatment": {
+      "display_name": "Pepper Bacterial Spot",
+      "pathogen": "Xanthomonas euvesicatoria / X. vesicatoria (bacterium)",
+      "treatment": "Copper-based bactericides (copper hydroxide @ 1.5 g/L) combined with mancozeb. Begin preventive sprays during humid weather.",
+      "cultural_practice": "Use disease-free transplants. Avoid overhead irrigation. Remove infected plant material. Do not handle plants when wet.",
+      "notes": "Circular to irregular water-soaked spots that become dark brown-black, sometimes with yellow halo. Affects leaves and fruit. Common in humid tropical/subtropical conditions."
+    },
+    "confidence_flag": "low_confidence",
+    "_source": "precomputed_demo"
+  }
+}

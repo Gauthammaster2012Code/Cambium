@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
+
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+:root {
+  --paper: #f2ecdc;
+  --paper-light: #f8f3e8;
+  --paper-deep: #e7deca;
+  --forest: #173f2b;
+  --forest-soft: #315d43;
+  --rust: #a8462a;
+  --rust-dark: #7c321f;
+  --gold: #c39a45;
+  --gold-dark: #8d6825;
+  --ink: #292b27;
+}
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Newsreader", serif;
+  -webkit-font-smoothing: antialiased;
+}
+::selection {
+  background: var(--rust);
+  color: var(--paper-light);
+}
+@layer utilities {
+  .bg-paper { background-color: var(--paper); }
+  .bg-paper-light { background-color: var(--paper-light); }
+  .bg-paper-deep { background-color: var(--paper-deep); }
+  .bg-forest { background-color: var(--forest); }
+  .bg-rust { background-color: var(--rust); }
+  .bg-rust-dark { background-color: var(--rust-dark); }
+  .text-paper { color: var(--paper); }
+  .text-paper-light { color: var(--paper-light); }
+  .text-forest { color: var(--forest); }
+  .text-rust { color: var(--rust); }
+  .text-gold { color: var(--gold); }
+  .text-gold-dark { color: var(--gold-dark); }
+  .text-ink { color: var(--ink); }
+  .border-forest { border-color: var(--forest); }
+  .border-rust { border-color: var(--rust); }
+  .border-gold { border-color: var(--gold); }
+  .font-display { font-family: "Fraunces", serif; }
+  .font-body { font-family: "Newsreader", serif; }
+  .font-mono { font-family: "IBM Plex Mono", monospace; }
+}
+@layer components {
+  .journal-link {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--forest);
+    text-underline-offset: 5px;
+  }
+  .journal-link:hover {
+    color: var(--rust);
+    text-decoration: underline;
+  }
+  .journal-link:focus-visible {
+    outline: 2px solid var(--rust);
+    outline-offset: 5px;
+  }
+  .section-index {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: color-mix(in srgb, var(--forest) 70%, transparent);
+  }
+}
+.paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(23, 63, 43, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 63, 43, 0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+.specimen-shadow {
+  box-shadow: 14px 16px 0 rgba(23, 63, 43, 0.13), 0 22px 55px rgba(41, 43, 39, 0.13);
+}
+.specimen-pulse {
+  box-shadow: 0 0 0 1px rgba(248, 243, 232, 0.85), 0 0 0 3px rgba(168, 70, 42, 0.4);
+  animation: specimenPulse 2.6s ease-out 1.4s infinite;
+}
+.heat-spot {
+  position: absolute;
+  display: block;
+  border-radius: 48% 52% 44% 56%;
+  background: radial-gradient(circle, rgba(168, 70, 42, 0.95) 0%, rgba(195, 154, 69, 0.85) 38%, rgba(195, 154, 69, 0.1) 68%, transparent 72%);
+  filter: blur(3px);
+}
+.evidence-sheet {
+  perspective: 900px;
+  box-shadow: 0 8px 0 rgba(168, 70, 42, 0.08);
+  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 31px, rgba(23, 63, 43, 0.055) 32px);
+}
+@keyframes specimenPulse {
+  0% { transform: scale(0.82); opacity: 0; }
+  35% { opacity: 1; }
+  75%, 100% { transform: scale(1.12); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

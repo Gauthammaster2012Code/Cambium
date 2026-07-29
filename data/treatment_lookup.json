@@ -1,0 +1,307 @@
+{
+  "_comment": "Treatment lookup keyed by canonical disease_id. Content is informational only — not a substitute for agronomist advice. Expand agronomic detail before competition submission.",
+
+  "tomato_early_blight": {
+    "display_name": "Tomato Early Blight",
+    "pathogen": "Alternaria solani (fungus)",
+    "treatment": "Apply copper-based fungicide (copper oxychloride 50 WP @ 3 g/L) or mancozeb 75 WP @ 2 g/L at 10-day intervals. Rotate with chlorothalonil. Begin at first symptom appearance.",
+    "cultural_practice": "Remove and destroy infected lower leaves. Ensure adequate plant spacing for air circulation. Avoid overhead irrigation; use drip irrigation where possible. Rotate tomato with non-solanaceous crops for at least 2 years.",
+    "notes": "Targets older/lower leaves first. Concentric ring lesions with yellow halo are diagnostic. High humidity and warm temperatures (24–29°C) favour spread."
+  },
+
+  "tomato_late_blight": {
+    "display_name": "Tomato Late Blight",
+    "pathogen": "Phytophthora infestans (oomycete)",
+    "treatment": "Apply metalaxyl + mancozeb (Ridomil Gold MZ) @ 2.5 g/L or cymoxanil + mancozeb @ 2 g/L preventively. Switch to contact fungicides (chlorothalonil, mancozeb) in dry conditions. Act within 24 h of symptom appearance.",
+    "cultural_practice": "Destroy all infected plant debris immediately. Avoid planting in low-lying areas prone to fog and dew accumulation. Use certified disease-free seed. Maintain potassium nutrition.",
+    "notes": "Spreads extremely rapidly under cool, wet conditions (10–25°C). Water-soaked lesions on leaves and stems; white sporulation on lower leaf surface in humid conditions. Can destroy a crop in days."
+  },
+
+  "tomato_leaf_mold": {
+    "display_name": "Tomato Leaf Mold",
+    "pathogen": "Passalora fulva / Cladosporium fulvum (fungus)",
+    "treatment": "Apply chlorothalonil or mancozeb at first signs. Ensure good ventilation in protected cultivation. Copper-based sprays provide moderate control.",
+    "cultural_practice": "Reduce relative humidity below 85% by improving ventilation. Avoid wetting foliage. Remove and destroy heavily infected leaves.",
+    "notes": "Primarily a disease of greenhouse/protected tomatoes. Yellow patches on upper leaf surface with olive-green to brown velvety growth on lower surface."
+  },
+
+  "tomato_septoria_leaf_spot": {
+    "display_name": "Tomato Septoria Leaf Spot",
+    "pathogen": "Septoria lycopersici (fungus)",
+    "treatment": "Apply mancozeb 75 WP @ 2 g/L or chlorothalonil 75 WP @ 2 g/L every 7–10 days during wet weather. Copper hydroxide is an alternative.",
+    "cultural_practice": "Remove infected lower leaves. Avoid working in the field when foliage is wet. Stake plants to improve air circulation. Crop rotation for 2+ years.",
+    "notes": "Numerous small circular spots with dark brown margins and grey-white centres with tiny dark pycnidia. Begins on lower leaves and moves upward."
+  },
+
+  "tomato_bacterial_spot": {
+    "display_name": "Tomato Bacterial Spot",
+    "pathogen": "Xanthomonas vesicatoria / X. perforans (bacterium)",
+    "treatment": "Copper-based bactericides (copper oxychloride 50 WP @ 3 g/L) combined with mancozeb provide suppression (not cure). Apply preventively before wet weather.",
+    "cultural_practice": "Use pathogen-free certified seed. Avoid overhead irrigation. Remove crop debris. Do not work with plants when wet.",
+    "notes": "Small, dark, water-soaked spots that become raised and scabby. No effective systemic bactericide; copper resistance is emerging in some strains."
+  },
+
+  "tomato_target_spot": {
+    "display_name": "Tomato Target Spot",
+    "pathogen": "Corynespora cassiicola (fungus)",
+    "treatment": "Flutriafol, azoxystrobin, or mancozeb at 10–14 day intervals. Most effective when applied preventively.",
+    "cultural_practice": "Improve air circulation. Avoid excessive nitrogen fertilisation. Remove infected leaves promptly.",
+    "notes": "Concentric ring lesions similar to Early Blight but lacking the yellow halo and with more irregular margins. Can affect fruit as well as leaves."
+  },
+
+  "tomato_spider_mites": {
+    "display_name": "Tomato Spider Mites (Two-Spotted)",
+    "pathogen": "Tetranychus urticae (arthropod pest, not a pathogen)",
+    "treatment": "Abamectin @ 0.5 mL/L or bifenazate. Alternate miticide classes to prevent resistance. Wettable sulphur (3 g/L) is an organic option. Apply to undersides of leaves.",
+    "cultural_practice": "Maintain adequate soil moisture (drought-stressed plants are more susceptible). Avoid broad-spectrum insecticides that kill natural predators (Phytoseiidae). Introduce predatory mites (Phytoseiulus persimilis) in protected cultivation.",
+    "notes": "Tiny yellowish-green mites on lower leaf surface; fine webbing is diagnostic. Causes stippling/bronzing of leaves. Hot, dry conditions favour rapid population growth."
+  },
+
+  "tomato_yellow_leaf_curl_virus": {
+    "display_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "pathogen": "Tomato Yellow Leaf Curl Virus (Begomovirus, transmitted by Bemisia tabaci whitefly)",
+    "treatment": "No cure once infected. Imidacloprid or thiamethoxam seed treatment to reduce whitefly vectors. Yellow sticky traps for monitoring. Mineral oil sprays (2%) reduce transmission.",
+    "cultural_practice": "Plant virus-resistant/tolerant varieties (e.g. TY-resistant hybrids). Rogue and destroy infected plants early. Use insect-proof net houses for seedling nursery. Control whitefly populations in surrounding crops.",
+    "notes": "Severe stunting, upward leaf curling, yellowing of leaf margins, flower abortion. Endemic in tropical/subtropical regions. Resistant variety selection is the most effective long-term strategy."
+  },
+
+  "tomato_mosaic_virus": {
+    "display_name": "Tomato Mosaic Virus (ToMV)",
+    "pathogen": "Tomato Mosaic Virus (Tobamovirus, mechanically transmitted)",
+    "treatment": "No cure. Control is entirely preventive.",
+    "cultural_practice": "Use certified virus-free seed or hot-water seed treatment (50°C for 25 min). Wash hands and sterilise tools with 10% trisodium phosphate solution between plants. Remove and destroy infected plants. Avoid tobacco products near plants (cross-contamination).",
+    "notes": "Mosaic pattern of light and dark green on leaves, leaf distortion, stunting. Extremely persistent — survives in dry plant debris for years."
+  },
+
+  "tomato_healthy": {
+    "display_name": "Tomato — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Maintain regular irrigation, balanced fertilisation (NPK), and scout for early disease signs weekly.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "corn_northern_leaf_blight": {
+    "display_name": "Corn Northern Leaf Blight",
+    "pathogen": "Setosphaeria turcica / Exserohilum turcicum (fungus)",
+    "treatment": "Propiconazole or azoxystrobin at VT/R1 growth stage if disease pressure is high. Economic threshold: >50% of plants showing symptoms before tasselling.",
+    "cultural_practice": "Plant resistant hybrids. Crop rotation with non-host crops. Bury or remove infected crop residue after harvest. Avoid continuous maize cultivation.",
+    "notes": "Long, cigar-shaped grey-green to tan lesions (2.5–15 cm) running parallel to leaf veins. Begins on lower leaves. Cool, moist conditions (18–27°C) favour disease."
+  },
+
+  "corn_gray_leaf_spot": {
+    "display_name": "Corn Gray Leaf Spot (Cercospora Leaf Spot)",
+    "pathogen": "Cercospora zeae-maydis (fungus)",
+    "treatment": "Strobilurin fungicides (azoxystrobin, picoxystrobin) are most effective. Apply at VT stage if lesions visible on third leaf below ear.",
+    "cultural_practice": "Crop rotation (minimum 1 year away from maize). Resistant hybrid selection is most cost-effective. Minimise irrigation frequency. Tilling infected residue reduces inoculum.",
+    "notes": "Rectangular, tan-grey lesions with distinct parallel margins following leaf veins. High humidity and minimum tillage are key risk factors. Economically significant in many maize-growing regions."
+  },
+
+  "corn_common_rust": {
+    "display_name": "Corn Common Rust",
+    "pathogen": "Puccinia sorghi (fungus)",
+    "treatment": "Triazole fungicides (propiconazole, tebuconazole) are effective if applied early. Rarely economically justified in field corn; more critical in sweet corn and popcorn.",
+    "cultural_practice": "Plant resistant varieties. Monitor for pustule development on upper and lower leaf surfaces. Rust is mainly a concern in cool, moist highland conditions.",
+    "notes": "Cinnamon-brown to brick-red oval pustules scattered across both leaf surfaces. Distinct from Southern Rust by pustule shape and distribution."
+  },
+
+  "corn_healthy": {
+    "display_name": "Corn — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Maintain adequate nitrogen nutrition and scout weekly during vegetative stages.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "pepper_bacterial_spot": {
+    "display_name": "Pepper Bacterial Spot",
+    "pathogen": "Xanthomonas euvesicatoria / X. vesicatoria (bacterium)",
+    "treatment": "Copper-based bactericides (copper hydroxide @ 1.5 g/L) combined with mancozeb. Begin preventive sprays during humid weather.",
+    "cultural_practice": "Use disease-free transplants. Avoid overhead irrigation. Remove infected plant material. Do not handle plants when wet.",
+    "notes": "Circular to irregular water-soaked spots that become dark brown-black, sometimes with yellow halo. Affects leaves and fruit. Common in humid tropical/subtropical conditions."
+  },
+
+  "pepper_healthy": {
+    "display_name": "Pepper — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Ensure consistent moisture, balanced NPK, and weekly pest/disease scouting.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "potato_early_blight": {
+    "display_name": "Potato Early Blight",
+    "pathogen": "Alternaria solani (fungus)",
+    "treatment": "Mancozeb 75 WP @ 2 g/L or chlorothalonil @ 2 g/L at 7–10 day intervals from 30 days after planting.",
+    "cultural_practice": "Use certified seed tubers. Maintain adequate potassium and avoid excessive nitrogen. Destroy infected haulm before harvest.",
+    "notes": "Dark brown lesions with concentric rings and yellow halo on lower/older leaves. Similar to Tomato Early Blight — same pathogen."
+  },
+
+  "potato_late_blight": {
+    "display_name": "Potato Late Blight",
+    "pathogen": "Phytophthora infestans (oomycete)",
+    "treatment": "Preventive sprays of metalaxyl + mancozeb or cymoxanil + mancozeb at 5–7 day intervals during wet/cool weather. Act immediately at first symptoms.",
+    "cultural_practice": "Use disease-free certified seed. Destroy infected volunteers. Earthing-up protects tubers from spore wash-down. Harvest on dry days.",
+    "notes": "The pathogen responsible for the Irish Potato Famine. Rapidly destructive. Water-soaked lesions with white sporulation on undersurface in humid conditions."
+  },
+
+  "potato_healthy": {
+    "display_name": "Potato — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Use certified seed tubers, maintain earthing-up schedule, monitor weekly.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "apple_scab": {
+    "display_name": "Apple Scab",
+    "pathogen": "Venturia inaequalis (fungus)",
+    "treatment": "Captan, myclobutanil, or thiophanate-methyl at 7-10 day intervals from green tip through petal fall. Timing relative to rain periods is critical.",
+    "cultural_practice": "Rake and destroy fallen leaves (primary inoculum source). Prune for open canopy. Plant scab-resistant varieties.",
+    "notes": "Olive-green to brown velvety lesions on leaves and fruit. Severe infections cause defoliation and unmarketable fruit."
+  },
+
+  "apple_black_rot": {
+    "display_name": "Apple Black Rot",
+    "pathogen": "Botryosphaeria obtusa (fungus)",
+    "treatment": "Captan or thiophanate-methyl. Remove infected mummified fruit (key inoculum source).",
+    "cultural_practice": "Prune out dead and cankered wood. Remove mummies from trees and ground. Good air circulation reduces disease pressure.",
+    "notes": "Frogeye leaf spot (circular lesions with purple margins and tan centre), fruit rot, and limb cankers are all expressions of the same pathogen."
+  },
+
+  "apple_cedar_apple_rust": {
+    "display_name": "Apple Cedar-Apple Rust",
+    "pathogen": "Gymnosporangium juniperi-virginianae (fungus — requires two hosts)",
+    "treatment": "Myclobutanil or propiconazole from pink through petal fall. Must be applied before infection occurs.",
+    "cultural_practice": "Remove nearby red cedar/juniper hosts if feasible. Plant rust-resistant apple varieties.",
+    "notes": "Requires alternation between apple and juniper/cedar hosts. Bright orange-yellow spots on upper leaf surface of apple."
+  },
+
+  "apple_healthy": {
+    "display_name": "Apple — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Maintain standard IPM scouting, pruning, and nutritional programme.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "grape_black_rot": {
+    "display_name": "Grape Black Rot",
+    "pathogen": "Guignardia bidwellii (fungus)",
+    "treatment": "Mancozeb, myclobutanil, or azoxystrobin applied preventively from bud break through bunch closure at 7–10 day intervals.",
+    "cultural_practice": "Remove mummified berries and infected canes. Improve canopy air circulation through shoot positioning and leaf removal.",
+    "notes": "Circular reddish-brown leaf lesions with dark borders and tiny black pycnidia. Mummified black berries are highly visible and diagnostic."
+  },
+
+  "grape_leaf_blight": {
+    "display_name": "Grape Leaf Blight (Isariopsis)",
+    "pathogen": "Pseudocercospora vitis / Isariopsis clavispora (fungus)",
+    "treatment": "Copper-based fungicides or mancozeb. Apply when symptoms first appear.",
+    "cultural_practice": "Improve air circulation. Remove infected leaves and debris.",
+    "notes": "Irregular brown lesions with indistinct margins. Angular lesions delimited by leaf veins in some species."
+  },
+
+  "grape_esca": {
+    "display_name": "Grape Esca (Black Measles)",
+    "pathogen": "Phaeoacremonium aleophilum, Phaeomoniella chlamydospora, and others (fungal complex)",
+    "treatment": "No effective systemic treatment once wood is infected. Trunk injection with sodium arsenite (where permitted) has been used historically but is now restricted.",
+    "cultural_practice": "Prune during dry weather to avoid spore infection. Protect wounds with wound sealants. Remove and destroy heavily infected vines.",
+    "notes": "Complex vascular disease. Interveinal chlorosis (tiger-stripe pattern) on leaves; fruit with black measles markings. Long-term threat to vineyard productivity."
+  },
+
+  "grape_healthy": {
+    "display_name": "Grape — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Standard canopy management, IPM scouting, and balanced nutrition.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "cherry_powdery_mildew": {
+    "display_name": "Cherry Powdery Mildew",
+    "pathogen": "Podosphaera clandestina (fungus)",
+    "treatment": "Sulphur-based fungicides, myclobutanil, or trifloxystrobin at 7–14 day intervals. Do not apply sulphur above 32°C.",
+    "cultural_practice": "Prune for open canopy. Avoid excessive nitrogen. Remove infected leaves.",
+    "notes": "White powdery growth on upper leaf surface. Young leaves most susceptible. Affects sweet and sour cherries."
+  },
+
+  "cherry_healthy": {
+    "display_name": "Cherry — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Standard pruning, nutrient management, and IPM scouting.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "peach_bacterial_spot": {
+    "display_name": "Peach Bacterial Spot",
+    "pathogen": "Xanthomonas arboricola pv. pruni (bacterium)",
+    "treatment": "Copper-based sprays (copper hydroxide) from green tip through shuck split at 5–7 day intervals during wet weather. Oxytetracycline is effective in some regions.",
+    "cultural_practice": "Plant in well-drained sites with good air circulation. Use resistant varieties. Avoid excessive pruning wounds. Zinc foliar sprays may reduce severity.",
+    "notes": "Circular water-soaked spots that dry to form shot-holes. Severe infections cause defoliation and fruit spotting. Warm, wet, windy weather favours spread."
+  },
+
+  "peach_healthy": {
+    "display_name": "Peach — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Standard dormant pruning, copper dormant spray, and IPM scouting.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "strawberry_leaf_scorch": {
+    "display_name": "Strawberry Leaf Scorch",
+    "pathogen": "Diplocarpon earlianum (fungus)",
+    "treatment": "Captan or myclobutanil at 7–10 day intervals from early spring.",
+    "cultural_practice": "Remove old/infected leaves after renovation. Avoid overhead irrigation. Improve bed drainage.",
+    "notes": "Numerous small, dark purple spots with white or tan centres. Severe cases give a 'scorched' appearance to the bed."
+  },
+
+  "strawberry_healthy": {
+    "display_name": "Strawberry — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Renovate beds after harvest. Maintain balanced nutrition and monitor for mites.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "squash_powdery_mildew": {
+    "display_name": "Squash Powdery Mildew",
+    "pathogen": "Podosphaera xanthii / Erysiphe cichoracearum (fungi)",
+    "treatment": "Sulphur 80 WP @ 2 g/L, myclobutanil, or potassium bicarbonate at first appearance. Neem oil (2%) is an organic option.",
+    "cultural_practice": "Plant resistant varieties. Avoid dense planting. Ensure good air circulation.",
+    "notes": "White powdery growth on upper and lower leaf surfaces. Older leaves affected first. Widespread in cucurbit crops."
+  },
+
+  "orange_haunglongbing": {
+    "display_name": "Citrus Greening / Huanglongbing (HLB)",
+    "pathogen": "Candidatus Liberibacter asiaticus (bacterium, transmitted by Diaphorina citri psyllid)",
+    "treatment": "No cure. Infected trees must be removed and destroyed. Treat with doxycycline (trunk injection, experimental) to delay symptom progression in some programmes.",
+    "cultural_practice": "Aggressive psyllid control with insecticides (imidacloprid, spirotetramat). Use certified disease-free nursery stock. Rapid removal of symptomatic trees.",
+    "notes": "Yellow dragon disease. Asymmetric blotchy mottle on leaves (key diagnostic), small misshapen fruit, bitter taste. One of the most destructive citrus diseases worldwide."
+  },
+
+  "blueberry_healthy": {
+    "display_name": "Blueberry — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Maintain soil pH 4.5–5.5. Monitor for mummy berry and blueberry shock virus.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "raspberry_healthy": {
+    "display_name": "Raspberry — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Remove spent floricanes after harvest. Monitor for cane diseases and spider mites.",
+    "notes": "No lesion regions detected above activation threshold."
+  },
+
+  "soybean_healthy": {
+    "display_name": "Soybean — Healthy",
+    "pathogen": null,
+    "treatment": "No treatment required.",
+    "cultural_practice": "Scout weekly for aphids, bean leaf beetle, and sudden death syndrome.",
+    "notes": "No lesion regions detected above activation threshold."
+  }
+}

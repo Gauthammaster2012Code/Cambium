@@ -1,0 +1,929 @@
+{
+  "_meta": {
+    "total_patterns": 53,
+    "shortcut_learning": 24,
+    "undertrained": 0,
+    "genuinely_hard": 29,
+    "priority_formula": {
+      "shortcut_learning": "frequency \u00d7 (1 \u2212 avg_iou)",
+      "undertrained": "frequency \u00d7 (1 \u2212 avg_training_count / undertrained_threshold)",
+      "genuinely_hard": "frequency \u00d7 0.25 (fixed urgency)"
+    }
+  },
+  "patterns": [
+    {
+      "pattern_id": "tomato_tomato_bacterial_spot_predicted_as_tomato_septoria_leaf_spot_shortcut_learning",
+      "predicted": "tomato_septoria_leaf_spot",
+      "true_label": "tomato_bacterial_spot",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 2,
+      "frequency": 0.0147,
+      "avg_iou": 0.098,
+      "avg_overlap_score": 0.098,
+      "avg_training_count": 4878.0,
+      "example_images": [
+        "Tom_Bact7.jpg",
+        "%2320+Bacterial+Spot+and+Speck.jpg"
+      ],
+      "urgency": 0.902,
+      "priority": 0.0133
+    },
+    {
+      "pattern_id": "tomato_tomato_yellow_leaf_curl_virus_predicted_as_tomato_bacterial_spot_shortcut_learning",
+      "predicted": "tomato_bacterial_spot",
+      "true_label": "tomato_yellow_leaf_curl_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0049,
+      "avg_overlap_score": 0.0049,
+      "avg_training_count": 10955.0,
+      "example_images": [
+        "tylcv-seminar-1-638.jpg"
+      ],
+      "urgency": 0.9951,
+      "priority": 0.0074
+    },
+    {
+      "pattern_id": "corn_corn_northern_leaf_blight_predicted_as_corn_gray_leaf_spot_genuinely_hard",
+      "predicted": "corn_gray_leaf_spot",
+      "true_label": "corn_northern_leaf_blight",
+      "cause": "genuinely_hard",
+      "crop": "corn",
+      "count": 4,
+      "frequency": 0.0294,
+      "avg_iou": 0.8418,
+      "avg_overlap_score": 0.8418,
+      "avg_training_count": 4438.0,
+      "example_images": [
+        "1321189.jpg",
+        "corn-disease-update-fig-3-gray-leaf-spot.jpg",
+        "corn-gray-leaf-spot-f4.jpg",
+        "0796.20graylssymt.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0073
+    },
+    {
+      "pattern_id": "tomato_tomato_yellow_leaf_curl_virus_predicted_as_tomato_leaf_mold_shortcut_learning",
+      "predicted": "tomato_leaf_mold",
+      "true_label": "tomato_yellow_leaf_curl_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0143,
+      "avg_overlap_score": 0.0143,
+      "avg_training_count": 10955.0,
+      "example_images": [
+        "17fc47.jpg"
+      ],
+      "urgency": 0.9857,
+      "priority": 0.0073
+    },
+    {
+      "pattern_id": "tomato_tomato_leaf_mold_predicted_as_corn_northern_leaf_blight_shortcut_learning",
+      "predicted": "corn_northern_leaf_blight",
+      "true_label": "tomato_leaf_mold",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0185,
+      "avg_overlap_score": 0.0185,
+      "avg_training_count": 3814.0,
+      "example_images": [
+        "BIGSD.jpg"
+      ],
+      "urgency": 0.9815,
+      "priority": 0.0073
+    },
+    {
+      "pattern_id": "tomato_tomato_yellow_leaf_curl_virus_predicted_as_chili_leaf_curl_shortcut_learning",
+      "predicted": "chili_leaf_curl",
+      "true_label": "tomato_yellow_leaf_curl_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0345,
+      "avg_overlap_score": 0.0345,
+      "avg_training_count": 10955.0,
+      "example_images": [
+        "fwa2013313115151.jpg"
+      ],
+      "urgency": 0.9655,
+      "priority": 0.0071
+    },
+    {
+      "pattern_id": "tomato_tomato_septoria_leaf_spot_predicted_as_tomato_early_blight_shortcut_learning",
+      "predicted": "tomato_early_blight",
+      "true_label": "tomato_septoria_leaf_spot",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0407,
+      "avg_overlap_score": 0.0407,
+      "avg_training_count": 4780.0,
+      "example_images": [
+        "RARZ4.jpg"
+      ],
+      "urgency": 0.9593,
+      "priority": 0.0071
+    },
+    {
+      "pattern_id": "tomato_tomato_septoria_leaf_spot_predicted_as_potato_early_blight_shortcut_learning",
+      "predicted": "potato_early_blight",
+      "true_label": "tomato_septoria_leaf_spot",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0466,
+      "avg_overlap_score": 0.0466,
+      "avg_training_count": 4780.0,
+      "example_images": [
+        "7-17-Photo3_Septoria-MARY.jpg"
+      ],
+      "urgency": 0.9534,
+      "priority": 0.0071
+    },
+    {
+      "pattern_id": "tomato_tomato_yellow_leaf_curl_virus_predicted_as_chili_yellowish_shortcut_learning",
+      "predicted": "chili_yellowish",
+      "true_label": "tomato_yellow_leaf_curl_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0382,
+      "avg_overlap_score": 0.0382,
+      "avg_training_count": 10955.0,
+      "example_images": [
+        "glyphosate.jpg"
+      ],
+      "urgency": 0.9618,
+      "priority": 0.0071
+    },
+    {
+      "pattern_id": "tomato_tomato_leaf_mold_predicted_as_wheat_black_rust_shortcut_learning",
+      "predicted": "wheat_black_rust",
+      "true_label": "tomato_leaf_mold",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0647,
+      "avg_overlap_score": 0.0647,
+      "avg_training_count": 3814.0,
+      "example_images": [
+        "black_leaf_mold_in_zina_tina.jpg"
+      ],
+      "urgency": 0.9353,
+      "priority": 0.0069
+    },
+    {
+      "pattern_id": "tomato_tomato_early_blight_predicted_as_tomato_septoria_leaf_spot_shortcut_learning",
+      "predicted": "tomato_septoria_leaf_spot",
+      "true_label": "tomato_early_blight",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0718,
+      "avg_overlap_score": 0.0718,
+      "avg_training_count": 3856.0,
+      "example_images": [
+        "bugs-and-blight-061.jpg"
+      ],
+      "urgency": 0.9282,
+      "priority": 0.0069
+    },
+    {
+      "pattern_id": "tomato_tomato_mosaic_virus_predicted_as_wheat_brown_rust_shortcut_learning",
+      "predicted": "wheat_brown_rust",
+      "true_label": "tomato_mosaic_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0673,
+      "avg_overlap_score": 0.0673,
+      "avg_training_count": 2881.0,
+      "example_images": [
+        "page_2.jpg"
+      ],
+      "urgency": 0.9327,
+      "priority": 0.0069
+    },
+    {
+      "pattern_id": "tomato_tomato_mosaic_virus_predicted_as_wheat_healthy_shortcut_learning",
+      "predicted": "wheat_healthy",
+      "true_label": "tomato_mosaic_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.0765,
+      "avg_overlap_score": 0.0765,
+      "avg_training_count": 2881.0,
+      "example_images": [
+        "tomato_virus_04_zoom.jpg"
+      ],
+      "urgency": 0.9235,
+      "priority": 0.0068
+    },
+    {
+      "pattern_id": "tomato_tomato_septoria_leaf_spot_predicted_as_tomato_bacterial_spot_shortcut_learning",
+      "predicted": "tomato_bacterial_spot",
+      "true_label": "tomato_septoria_leaf_spot",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1068,
+      "avg_overlap_score": 0.1068,
+      "avg_training_count": 4780.0,
+      "example_images": [
+        "0.jpg"
+      ],
+      "urgency": 0.8932,
+      "priority": 0.0066
+    },
+    {
+      "pattern_id": "tomato_tomato_leaf_mold_predicted_as_tomato_early_blight_shortcut_learning",
+      "predicted": "tomato_early_blight",
+      "true_label": "tomato_leaf_mold",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1171,
+      "avg_overlap_score": 0.1171,
+      "avg_training_count": 3814.0,
+      "example_images": [
+        "fungus-univ-of-minnesoeta.jpg"
+      ],
+      "urgency": 0.8829,
+      "priority": 0.0065
+    },
+    {
+      "pattern_id": "pepper_pepper_bacterial_spot_predicted_as_tomato_bacterial_spot_shortcut_learning",
+      "predicted": "tomato_bacterial_spot",
+      "true_label": "pepper_bacterial_spot",
+      "cause": "shortcut_learning",
+      "crop": "pepper",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1267,
+      "avg_overlap_score": 0.1267,
+      "avg_training_count": 2763.0,
+      "example_images": [
+        "01.jpg"
+      ],
+      "urgency": 0.8733,
+      "priority": 0.0065
+    },
+    {
+      "pattern_id": "potato_potato_late_blight_predicted_as_potato_early_blight_shortcut_learning",
+      "predicted": "potato_early_blight",
+      "true_label": "potato_late_blight",
+      "cause": "shortcut_learning",
+      "crop": "potato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1643,
+      "avg_overlap_score": 0.1643,
+      "avg_training_count": 3994.0,
+      "example_images": [
+        "LateBlight04.jpg"
+      ],
+      "urgency": 0.8357,
+      "priority": 0.0062
+    },
+    {
+      "pattern_id": "tomato_tomato_late_blight_predicted_as_potato_healthy_shortcut_learning",
+      "predicted": "potato_healthy",
+      "true_label": "tomato_late_blight",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1674,
+      "avg_overlap_score": 0.1674,
+      "avg_training_count": 4823.0,
+      "example_images": [
+        "E%29Tomato-late-blight-foliar.jpg"
+      ],
+      "urgency": 0.8326,
+      "priority": 0.0062
+    },
+    {
+      "pattern_id": "potato_potato_late_blight_predicted_as_chili_leaf_spot_shortcut_learning",
+      "predicted": "chili_leaf_spot",
+      "true_label": "potato_late_blight",
+      "cause": "shortcut_learning",
+      "crop": "potato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1636,
+      "avg_overlap_score": 0.1636,
+      "avg_training_count": 3994.0,
+      "example_images": [
+        "potato-late-blight.jpg"
+      ],
+      "urgency": 0.8364,
+      "priority": 0.0062
+    },
+    {
+      "pattern_id": "squash_squash_powdery_mildew_predicted_as_cucumber_gummy_stem_blight_shortcut_learning",
+      "predicted": "cucumber_gummy_stem_blight",
+      "true_label": "squash_powdery_mildew",
+      "cause": "shortcut_learning",
+      "crop": "squash",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.2063,
+      "avg_overlap_score": 0.2063,
+      "avg_training_count": 2914.0,
+      "example_images": [
+        "powdery-mildew-erysiphe-plantani-on-young-sycamore-leaves-b774tm.jpg"
+      ],
+      "urgency": 0.7937,
+      "priority": 0.0059
+    },
+    {
+      "pattern_id": "tomato_tomato_early_blight_predicted_as_tomato_bacterial_spot_shortcut_learning",
+      "predicted": "tomato_bacterial_spot",
+      "true_label": "tomato_early_blight",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.2085,
+      "avg_overlap_score": 0.2085,
+      "avg_training_count": 3856.0,
+      "example_images": [
+        "039b47d574bc4bb8a14259a1cd96a741.jpg"
+      ],
+      "urgency": 0.7915,
+      "priority": 0.0059
+    },
+    {
+      "pattern_id": "tomato_tomato_mosaic_virus_predicted_as_tomato_leaf_mold_shortcut_learning",
+      "predicted": "tomato_leaf_mold",
+      "true_label": "tomato_mosaic_virus",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.1973,
+      "avg_overlap_score": 0.1973,
+      "avg_training_count": 2881.0,
+      "example_images": [
+        "D%29AlfMov.jpg"
+      ],
+      "urgency": 0.8027,
+      "priority": 0.0059
+    },
+    {
+      "pattern_id": "tomato_tomato_bacterial_spot_predicted_as_corn_common_rust_shortcut_learning",
+      "predicted": "corn_common_rust",
+      "true_label": "tomato_bacterial_spot",
+      "cause": "shortcut_learning",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.241,
+      "avg_overlap_score": 0.241,
+      "avg_training_count": 4878.0,
+      "example_images": [
+        "Tom_Bact3.jpg"
+      ],
+      "urgency": 0.759,
+      "priority": 0.0056
+    },
+    {
+      "pattern_id": "corn_corn_gray_leaf_spot_predicted_as_corn_northern_leaf_blight_genuinely_hard",
+      "predicted": "corn_northern_leaf_blight",
+      "true_label": "corn_gray_leaf_spot",
+      "cause": "genuinely_hard",
+      "crop": "corn",
+      "count": 3,
+      "frequency": 0.0221,
+      "avg_iou": 0.739,
+      "avg_overlap_score": 0.739,
+      "avg_training_count": 2418.0,
+      "example_images": [
+        "strom5.jpg",
+        "rsz0803Figure6.jpg",
+        "IMG_42231.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0055
+    },
+    {
+      "pattern_id": "apple_apple_scab_predicted_as_wheat_mite_shortcut_learning",
+      "predicted": "wheat_mite",
+      "true_label": "apple_scab",
+      "cause": "shortcut_learning",
+      "crop": "apple",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.2623,
+      "avg_overlap_score": 0.2623,
+      "avg_training_count": 3018.0,
+      "example_images": [
+        "816.jpg"
+      ],
+      "urgency": 0.7377,
+      "priority": 0.0055
+    },
+    {
+      "pattern_id": "tomato_tomato_bacterial_spot_predicted_as_tomato_septoria_leaf_spot_genuinely_hard",
+      "predicted": "tomato_septoria_leaf_spot",
+      "true_label": "tomato_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 3,
+      "frequency": 0.0221,
+      "avg_iou": 0.54,
+      "avg_overlap_score": 0.54,
+      "avg_training_count": 4878.0,
+      "example_images": [
+        "tomato_V8.jpg",
+        "Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg",
+        "tomato_bacterial-speck_01_zoom.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0055
+    },
+    {
+      "pattern_id": "potato_potato_early_blight_predicted_as_potato_late_blight_shortcut_learning",
+      "predicted": "potato_late_blight",
+      "true_label": "potato_early_blight",
+      "cause": "shortcut_learning",
+      "crop": "potato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.3084,
+      "avg_overlap_score": 0.3084,
+      "avg_training_count": 4054.0,
+      "example_images": [
+        "backus-056-potato-blight.jpg"
+      ],
+      "urgency": 0.6916,
+      "priority": 0.0051
+    },
+    {
+      "pattern_id": "pepper_pepper_bacterial_spot_predicted_as_chili_leaf_spot_genuinely_hard",
+      "predicted": "chili_leaf_spot",
+      "true_label": "pepper_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "pepper",
+      "count": 2,
+      "frequency": 0.0147,
+      "avg_iou": 0.7532,
+      "avg_overlap_score": 0.7532,
+      "avg_training_count": 2763.0,
+      "example_images": [
+        "bacterial_leaf_spot_pepper_l.jpg",
+        "Bacterial-spot-pepper2.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0037
+    },
+    {
+      "pattern_id": "pepper_pepper_bacterial_spot_predicted_as_tomato_bacterial_spot_genuinely_hard",
+      "predicted": "tomato_bacterial_spot",
+      "true_label": "pepper_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "pepper",
+      "count": 2,
+      "frequency": 0.0147,
+      "avg_iou": 0.659,
+      "avg_overlap_score": 0.659,
+      "avg_training_count": 2763.0,
+      "example_images": [
+        "pepper-spot.jpg",
+        "000.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0037
+    },
+    {
+      "pattern_id": "corn_corn_common_rust_predicted_as_wheat_brown_rust_genuinely_hard",
+      "predicted": "wheat_brown_rust",
+      "true_label": "corn_common_rust",
+      "cause": "genuinely_hard",
+      "crop": "corn",
+      "count": 2,
+      "frequency": 0.0147,
+      "avg_iou": 0.8716,
+      "avg_overlap_score": 0.8716,
+      "avg_training_count": 4212.0,
+      "example_images": [
+        "393.jpg",
+        "80104747.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0037
+    },
+    {
+      "pattern_id": "potato_potato_early_blight_predicted_as_tomato_early_blight_genuinely_hard",
+      "predicted": "tomato_early_blight",
+      "true_label": "potato_early_blight",
+      "cause": "genuinely_hard",
+      "crop": "potato",
+      "count": 2,
+      "frequency": 0.0147,
+      "avg_iou": 0.6714,
+      "avg_overlap_score": 0.6714,
+      "avg_training_count": 4054.0,
+      "example_images": [
+        "earlyblightpotato.jpg",
+        "early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0037
+    },
+    {
+      "pattern_id": "potato_potato_late_blight_predicted_as_tomato_late_blight_genuinely_hard",
+      "predicted": "tomato_late_blight",
+      "true_label": "potato_late_blight",
+      "cause": "genuinely_hard",
+      "crop": "potato",
+      "count": 2,
+      "frequency": 0.0147,
+      "avg_iou": 0.605,
+      "avg_overlap_score": 0.605,
+      "avg_training_count": 3994.0,
+      "example_images": [
+        "5816740026_d42ef24413_Phytophthora-Infestans.jpg",
+        "20090710-lateblight.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0037
+    },
+    {
+      "pattern_id": "grape_grape_black_rot_predicted_as_cucumber_gummy_stem_blight_genuinely_hard",
+      "predicted": "cucumber_gummy_stem_blight",
+      "true_label": "grape_black_rot",
+      "cause": "genuinely_hard",
+      "crop": "grape",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.6849,
+      "avg_overlap_score": 0.6849,
+      "avg_training_count": 2696.0,
+      "example_images": [
+        "Black%20rot%20on%20foliage.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "pepper_pepper_bacterial_spot_predicted_as_apple_scab_genuinely_hard",
+      "predicted": "apple_scab",
+      "true_label": "pepper_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "pepper",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.3745,
+      "avg_overlap_score": 0.3745,
+      "avg_training_count": 2763.0,
+      "example_images": [
+        "CMVpepperLeafShock-copy-50QUALITY-1ge8umw.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "pepper_pepper_bacterial_spot_predicted_as_tomato_septoria_leaf_spot_genuinely_hard",
+      "predicted": "tomato_septoria_leaf_spot",
+      "true_label": "pepper_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "pepper",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.5498,
+      "avg_overlap_score": 0.5498,
+      "avg_training_count": 2763.0,
+      "example_images": [
+        "00.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_bacterial_spot_predicted_as_pepper_bacterial_spot_genuinely_hard",
+      "predicted": "pepper_bacterial_spot",
+      "true_label": "tomato_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.6283,
+      "avg_overlap_score": 0.6283,
+      "avg_training_count": 4878.0,
+      "example_images": [
+        "bact-spot-fig-1.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_late_blight_predicted_as_tomato_early_blight_genuinely_hard",
+      "predicted": "tomato_early_blight",
+      "true_label": "tomato_late_blight",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.5439,
+      "avg_overlap_score": 0.5439,
+      "avg_training_count": 4823.0,
+      "example_images": [
+        "IMG_5808.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_mosaic_virus_predicted_as_wheat_mite_genuinely_hard",
+      "predicted": "wheat_mite",
+      "true_label": "tomato_mosaic_virus",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.8713,
+      "avg_overlap_score": 0.8713,
+      "avg_training_count": 2881.0,
+      "example_images": [
+        "Tomato-Mosaic-1wdr2jx-300x225.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "potato_potato_early_blight_predicted_as_potato_late_blight_genuinely_hard",
+      "predicted": "potato_late_blight",
+      "true_label": "potato_early_blight",
+      "cause": "genuinely_hard",
+      "crop": "potato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.6662,
+      "avg_overlap_score": 0.6662,
+      "avg_training_count": 4054.0,
+      "example_images": [
+        "potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "apple_apple_scab_predicted_as_tomato_leaf_mold_genuinely_hard",
+      "predicted": "tomato_leaf_mold",
+      "true_label": "apple_scab",
+      "cause": "genuinely_hard",
+      "crop": "apple",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.5912,
+      "avg_overlap_score": 0.5912,
+      "avg_training_count": 3018.0,
+      "example_images": [
+        "apple%20scabnew.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_septoria_leaf_spot_predicted_as_potato_early_blight_genuinely_hard",
+      "predicted": "potato_early_blight",
+      "true_label": "tomato_septoria_leaf_spot",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.8434,
+      "avg_overlap_score": 0.8434,
+      "avg_training_count": 4780.0,
+      "example_images": [
+        "2STEM.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_early_blight_predicted_as_cucumber_anthracnose_genuinely_hard",
+      "predicted": "cucumber_anthracnose",
+      "true_label": "tomato_early_blight",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.7518,
+      "avg_overlap_score": 0.7518,
+      "avg_training_count": 3856.0,
+      "example_images": [
+        "100983448.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "potato_potato_late_blight_predicted_as_potato_early_blight_genuinely_hard",
+      "predicted": "potato_early_blight",
+      "true_label": "potato_late_blight",
+      "cause": "genuinely_hard",
+      "crop": "potato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.8425,
+      "avg_overlap_score": 0.8425,
+      "avg_training_count": 3994.0,
+      "example_images": [
+        "1421_0.jpeg?itok=FMtmgePj.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "pepper_pepper_bacterial_spot_predicted_as_tomato_late_blight_genuinely_hard",
+      "predicted": "tomato_late_blight",
+      "true_label": "pepper_bacterial_spot",
+      "cause": "genuinely_hard",
+      "crop": "pepper",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.7793,
+      "avg_overlap_score": 0.7793,
+      "avg_training_count": 2763.0,
+      "example_images": [
+        "H5w92.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "corn_corn_common_rust_predicted_as_corn_gray_leaf_spot_genuinely_hard",
+      "predicted": "corn_gray_leaf_spot",
+      "true_label": "corn_common_rust",
+      "cause": "genuinely_hard",
+      "crop": "corn",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.8806,
+      "avg_overlap_score": 0.8806,
+      "avg_training_count": 4212.0,
+      "example_images": [
+        "0796.52srusttelia.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "corn_corn_northern_leaf_blight_predicted_as_corn_common_rust_genuinely_hard",
+      "predicted": "corn_common_rust",
+      "true_label": "corn_northern_leaf_blight",
+      "cause": "genuinely_hard",
+      "crop": "corn",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.691,
+      "avg_overlap_score": 0.691,
+      "avg_training_count": 4438.0,
+      "example_images": [
+        "Corn-SCLB-2017-1.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "potato_potato_late_blight_predicted_as_apple_scab_genuinely_hard",
+      "predicted": "apple_scab",
+      "true_label": "potato_late_blight",
+      "cause": "genuinely_hard",
+      "crop": "potato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.321,
+      "avg_overlap_score": 0.321,
+      "avg_training_count": 3994.0,
+      "example_images": [
+        "irish-blight-symptoms-on-potato-leaves-atmf8b.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "apple_apple_scab_predicted_as_squash_powdery_mildew_genuinely_hard",
+      "predicted": "squash_powdery_mildew",
+      "true_label": "apple_scab",
+      "cause": "genuinely_hard",
+      "crop": "apple",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.9095,
+      "avg_overlap_score": 0.9095,
+      "avg_training_count": 3018.0,
+      "example_images": [
+        "apple%20scab%20leaf.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_septoria_leaf_spot_predicted_as_tomato_early_blight_genuinely_hard",
+      "predicted": "tomato_early_blight",
+      "true_label": "tomato_septoria_leaf_spot",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.8264,
+      "avg_overlap_score": 0.8264,
+      "avg_training_count": 4780.0,
+      "example_images": [
+        "sept4disease-019.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_mosaic_virus_predicted_as_tomato_late_blight_genuinely_hard",
+      "predicted": "tomato_late_blight",
+      "true_label": "tomato_mosaic_virus",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.7594,
+      "avg_overlap_score": 0.7594,
+      "avg_training_count": 2881.0,
+      "example_images": [
+        "tmv-tomato-9.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "grape_grape_black_rot_predicted_as_wheat_mite_genuinely_hard",
+      "predicted": "wheat_mite",
+      "true_label": "grape_black_rot",
+      "cause": "genuinely_hard",
+      "crop": "grape",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.6117,
+      "avg_overlap_score": 0.6117,
+      "avg_training_count": 2696.0,
+      "example_images": [
+        "03gb.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "apple_apple_scab_predicted_as_strawberry_leaf_scorch_genuinely_hard",
+      "predicted": "strawberry_leaf_scorch",
+      "true_label": "apple_scab",
+      "cause": "genuinely_hard",
+      "crop": "apple",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.5249,
+      "avg_overlap_score": 0.5249,
+      "avg_training_count": 3018.0,
+      "example_images": [
+        "1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    },
+    {
+      "pattern_id": "tomato_tomato_septoria_leaf_spot_predicted_as_tomato_bacterial_spot_genuinely_hard",
+      "predicted": "tomato_bacterial_spot",
+      "true_label": "tomato_septoria_leaf_spot",
+      "cause": "genuinely_hard",
+      "crop": "tomato",
+      "count": 1,
+      "frequency": 0.0074,
+      "avg_iou": 0.4905,
+      "avg_overlap_score": 0.4905,
+      "avg_training_count": 4780.0,
+      "example_images": [
+        "2septoria-tomato.jpg"
+      ],
+      "urgency": 0.25,
+      "priority": 0.0019
+    }
+  ]
+}

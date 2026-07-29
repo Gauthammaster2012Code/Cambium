@@ -1,0 +1,80 @@
+{
+  "_comment": "Confusion pair reference for DifferentialReasoner. Each entry describes a commonly-confused disease pair and the visual feature that distinguishes them. Used by edm/differential_reasoner.py.",
+
+  "tomato_early_blight_vs_tomato_late_blight": {
+    "class_a": "tomato_early_blight",
+    "class_b": "tomato_late_blight",
+    "distinguishing_feature": "concentric ring pattern",
+    "class_a_description": "Early Blight shows distinct concentric rings forming a 'bullseye' target pattern, usually with a yellow chlorotic halo around the lesion.",
+    "class_b_description": "Late Blight shows large, irregular, water-soaked blotches without ring structure. Lesions expand rapidly and lack defined margins.",
+    "high_confidence_a": "The concentric ring pattern is present — this rules out Late Blight, which produces amorphous blotches.",
+    "high_confidence_b": "No concentric ring structure visible — the irregular water-soaked blotch morphology is more consistent with Late Blight.",
+    "low_confidence": "The lesion shows some ring structure but with irregular margins — borderline between Early and Late Blight; field conditions and rate of spread provide additional context."
+  },
+
+  "tomato_early_blight_vs_tomato_target_spot": {
+    "class_a": "tomato_early_blight",
+    "class_b": "tomato_target_spot",
+    "distinguishing_feature": "yellow chlorotic halo",
+    "class_a_description": "Early Blight lesions are typically surrounded by a distinct yellow chlorotic halo.",
+    "class_b_description": "Target Spot lesions have concentric rings but lack the prominent yellow halo of Early Blight.",
+    "high_confidence_a": "The yellow halo around the lesion is present — consistent with Early Blight over Target Spot.",
+    "high_confidence_b": "No yellow halo around the concentric-ring lesion — more consistent with Target Spot.",
+    "low_confidence": "Ring pattern present; halo indistinct — borderline case between Early Blight and Target Spot."
+  },
+
+  "tomato_early_blight_vs_tomato_septoria_leaf_spot": {
+    "class_a": "tomato_early_blight",
+    "class_b": "tomato_septoria_leaf_spot",
+    "distinguishing_feature": "lesion size",
+    "class_a_description": "Early Blight lesions are larger (1–2 cm), fewer, and show concentric rings.",
+    "class_b_description": "Septoria Leaf Spot lesions are smaller (3–5 mm), much more numerous, with grey-white centres and dark margins.",
+    "high_confidence_a": "Large lesion with ring structure — consistent with Early Blight; Septoria produces many small spots.",
+    "high_confidence_b": "Multiple small spots with light centres and dark margins — consistent with Septoria Leaf Spot; fewer and larger with rings would indicate Early Blight.",
+    "low_confidence": "Lesion size is intermediate — both diseases are plausible; examine the full leaf for lesion number and size distribution."
+  },
+
+  "corn_northern_leaf_blight_vs_corn_gray_leaf_spot": {
+    "class_a": "corn_northern_leaf_blight",
+    "class_b": "corn_gray_leaf_spot",
+    "distinguishing_feature": "lesion shape and margin regularity",
+    "class_a_description": "NLB produces large, cigar-shaped lesions (2.5–15 cm) with wavy, irregular margins that taper at the ends.",
+    "class_b_description": "Gray Leaf Spot produces rectangular lesions with strictly parallel, vein-delimited margins and a more uniform width.",
+    "high_confidence_a": "Elongated lesion with tapered ends and irregular margins — consistent with Northern Leaf Blight.",
+    "high_confidence_b": "Rectangular lesion with strictly parallel, vein-constrained margins — consistent with Gray Leaf Spot.",
+    "low_confidence": "Elongated lesion detected; margin regularity is intermediate — could be either NLB or GLS; lesion width-to-length ratio and margin sharpness require closer inspection."
+  },
+
+  "tomato_bacterial_spot_vs_tomato_septoria_leaf_spot": {
+    "class_a": "tomato_bacterial_spot",
+    "class_b": "tomato_septoria_leaf_spot",
+    "distinguishing_feature": "lesion centre colour",
+    "class_a_description": "Bacterial Spot lesions have dark brown-black greasy centres, often with a raised or water-soaked appearance.",
+    "class_b_description": "Septoria Leaf Spot lesions have a distinctive grey-white centre with tiny dark pycnidia visible under magnification.",
+    "high_confidence_a": "Dark, uniform-coloured lesion without light-coloured centre — consistent with Bacterial Spot.",
+    "high_confidence_b": "Light grey-white centre within a dark ring — characteristic of Septoria Leaf Spot; Bacterial Spot lesions remain uniformly dark.",
+    "low_confidence": "Small dark spot detected — centre colour ambiguous; examine for pycnidia (Septoria) vs uniform dark greasy centre (Bacterial Spot)."
+  },
+
+  "tomato_late_blight_vs_tomato_leaf_mold": {
+    "class_a": "tomato_late_blight",
+    "class_b": "tomato_leaf_mold",
+    "distinguishing_feature": "lesion darkness and spread rate",
+    "class_a_description": "Late Blight lesions are dark brown-black, rapidly expanding, often with white sporulation on the underside.",
+    "class_b_description": "Leaf Mold causes yellowing on the upper surface with olive-green velvety growth on the underside — lighter in colour and slower to expand.",
+    "high_confidence_a": "Dark rapidly-spreading blotch — consistent with Late Blight; Leaf Mold causes lighter yellow discolouration.",
+    "high_confidence_b": "Yellow-olive discolouration without dark necrosis — consistent with Leaf Mold rather than Late Blight.",
+    "low_confidence": "Yellowing with some darkening — ambiguous; underside sporulation colour (white = Late Blight, olive = Leaf Mold) is the definitive distinguishing character."
+  },
+
+  "pepper_bacterial_spot_vs_tomato_bacterial_spot": {
+    "class_a": "pepper_bacterial_spot",
+    "class_b": "tomato_bacterial_spot",
+    "distinguishing_feature": "host identity (crop type)",
+    "class_a_description": "Pepper Bacterial Spot on capsicum/chilli leaves — same Xanthomonas complex, similar lesion morphology.",
+    "class_b_description": "Tomato Bacterial Spot on tomato leaves.",
+    "high_confidence_a": "Bacterial spot morphology on pepper-type leaf — consistent with Pepper Bacterial Spot.",
+    "high_confidence_b": "Bacterial spot morphology on tomato-type leaf — consistent with Tomato Bacterial Spot.",
+    "low_confidence": "Bacterial spot lesion detected — crop identity (leaf shape, surface texture) is the primary differentiator between these two closely related diseases."
+  }
+}

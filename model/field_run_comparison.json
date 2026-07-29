@@ -1,0 +1,738 @@
+{
+  "common_images": 136,
+  "baseline": {
+    "evaluated": 136,
+    "errors": 66,
+    "accuracy": 0.5147058823529411,
+    "confusion_pairs": [
+      {
+        "true": "tomato_bacterial_spot",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 5
+      },
+      {
+        "true": "corn_northern_leaf_blight",
+        "predicted": "corn_gray_leaf_spot",
+        "count": 4
+      },
+      {
+        "true": "pepper_bacterial_spot",
+        "predicted": "tomato_bacterial_spot",
+        "count": 3
+      },
+      {
+        "true": "corn_gray_leaf_spot",
+        "predicted": "corn_northern_leaf_blight",
+        "count": 3
+      },
+      {
+        "true": "tomato_septoria_leaf_spot",
+        "predicted": "tomato_bacterial_spot",
+        "count": 2
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "potato_early_blight",
+        "count": 2
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "tomato_late_blight",
+        "count": 2
+      },
+      {
+        "true": "tomato_septoria_leaf_spot",
+        "predicted": "potato_early_blight",
+        "count": 2
+      },
+      {
+        "true": "corn_common_rust",
+        "predicted": "wheat_brown_rust",
+        "count": 2
+      },
+      {
+        "true": "pepper_bacterial_spot",
+        "predicted": "chili_leaf_spot",
+        "count": 2
+      },
+      {
+        "true": "tomato_septoria_leaf_spot",
+        "predicted": "tomato_early_blight",
+        "count": 2
+      },
+      {
+        "true": "potato_early_blight",
+        "predicted": "potato_late_blight",
+        "count": 2
+      },
+      {
+        "true": "potato_early_blight",
+        "predicted": "tomato_early_blight",
+        "count": 2
+      },
+      {
+        "true": "pepper_bacterial_spot",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "tomato_bacterial_spot",
+        "count": 1
+      },
+      {
+        "true": "grape_black_rot",
+        "predicted": "wheat_mite",
+        "count": 1
+      },
+      {
+        "true": "corn_common_rust",
+        "predicted": "corn_gray_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "cucumber_anthracnose",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "tomato_leaf_mold",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "strawberry_leaf_scorch",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "wheat_mite",
+        "count": 1
+      },
+      {
+        "true": "tomato_leaf_mold",
+        "predicted": "corn_northern_leaf_blight",
+        "count": 1
+      },
+      {
+        "true": "grape_black_rot",
+        "predicted": "cucumber_gummy_stem_blight",
+        "count": 1
+      },
+      {
+        "true": "pepper_bacterial_spot",
+        "predicted": "apple_scab",
+        "count": 1
+      },
+      {
+        "true": "corn_northern_leaf_blight",
+        "predicted": "corn_common_rust",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "tomato_leaf_mold",
+        "count": 1
+      },
+      {
+        "true": "tomato_late_blight",
+        "predicted": "potato_healthy",
+        "count": 1
+      },
+      {
+        "true": "pepper_bacterial_spot",
+        "predicted": "tomato_late_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_late_blight",
+        "predicted": "tomato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_bacterial_spot",
+        "predicted": "corn_common_rust",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "wheat_mite",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "squash_powdery_mildew",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "tomato_leaf_mold",
+        "count": 1
+      },
+      {
+        "true": "tomato_bacterial_spot",
+        "predicted": "pepper_bacterial_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_leaf_mold",
+        "predicted": "wheat_black_rust",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_leaf_mold",
+        "predicted": "tomato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "chili_leaf_curl",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "chili_yellowish",
+        "count": 1
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "apple_scab",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "wheat_brown_rust",
+        "count": 1
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "chili_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "squash_powdery_mildew",
+        "predicted": "cucumber_gummy_stem_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "tomato_late_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "wheat_healthy",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "tomato_bacterial_spot",
+        "count": 1
+      }
+    ]
+  },
+  "candidate": {
+    "evaluated": 136,
+    "errors": 63,
+    "accuracy": 0.5367647058823529,
+    "confusion_pairs": [
+      {
+        "true": "tomato_bacterial_spot",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 6
+      },
+      {
+        "true": "corn_northern_leaf_blight",
+        "predicted": "corn_gray_leaf_spot",
+        "count": 4
+      },
+      {
+        "true": "potato_early_blight",
+        "predicted": "potato_late_blight",
+        "count": 4
+      },
+      {
+        "true": "pepper_bacterial_spot",
+        "predicted": "tomato_bacterial_spot",
+        "count": 3
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "potato_early_blight",
+        "count": 3
+      },
+      {
+        "true": "corn_gray_leaf_spot",
+        "predicted": "corn_northern_leaf_blight",
+        "count": 3
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "tomato_bacterial_spot",
+        "count": 2
+      },
+      {
+        "true": "corn_common_rust",
+        "predicted": "corn_northern_leaf_blight",
+        "count": 2
+      },
+      {
+        "true": "tomato_late_blight",
+        "predicted": "potato_late_blight",
+        "count": 2
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "tomato_late_blight",
+        "count": 2
+      },
+      {
+        "true": "tomato_septoria_leaf_spot",
+        "predicted": "potato_early_blight",
+        "count": 2
+      },
+      {
+        "true": "tomato_bacterial_spot",
+        "predicted": "pepper_bacterial_spot",
+        "count": 2
+      },
+      {
+        "true": "potato_early_blight",
+        "predicted": "tomato_early_blight",
+        "count": 2
+      },
+      {
+        "true": "tomato_septoria_leaf_spot",
+        "predicted": "tomato_bacterial_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "tomato_late_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "tomato_mosaic_virus",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "tomato_leaf_mold",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "strawberry_leaf_scorch",
+        "count": 1
+      },
+      {
+        "true": "tomato_late_blight",
+        "predicted": "tomato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_leaf_mold",
+        "predicted": "corn_northern_leaf_blight",
+        "count": 1
+      },
+      {
+        "true": "grape_black_rot",
+        "predicted": "tomato_bacterial_spot",
+        "count": 1
+      },
+      {
+        "true": "corn_northern_leaf_blight",
+        "predicted": "corn_common_rust",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_late_blight",
+        "predicted": "potato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_septoria_leaf_spot",
+        "predicted": "tomato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "potato_late_blight",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "tomato_leaf_mold",
+        "count": 1
+      },
+      {
+        "true": "apple_scab",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_leaf_mold",
+        "predicted": "potato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "tomato_septoria_leaf_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_early_blight",
+        "predicted": "potato_early_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "tomato_yellow_leaf_curl_virus",
+        "count": 1
+      },
+      {
+        "true": "tomato_leaf_mold",
+        "predicted": "tomato_late_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "chili_leaf_curl",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "corn_northern_leaf_blight",
+        "count": 1
+      },
+      {
+        "true": "potato_late_blight",
+        "predicted": "pepper_bacterial_spot",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "tomato_leaf_mold",
+        "count": 1
+      },
+      {
+        "true": "tomato_mosaic_virus",
+        "predicted": "tomato_late_blight",
+        "count": 1
+      },
+      {
+        "true": "tomato_yellow_leaf_curl_virus",
+        "predicted": "tomato_late_blight",
+        "count": 1
+      }
+    ]
+  },
+  "changed_predictions": [
+    {
+      "filename": "00.jpg",
+      "baseline": "tomato_septoria_leaf_spot",
+      "candidate": "tomato_bacterial_spot",
+      "true": "pepper_bacterial_spot",
+      "improved": false
+    },
+    {
+      "filename": "000.jpg",
+      "baseline": "tomato_bacterial_spot",
+      "candidate": "pepper_bacterial_spot",
+      "true": "pepper_bacterial_spot",
+      "improved": true
+    },
+    {
+      "filename": "03gb.jpg",
+      "baseline": "wheat_mite",
+      "candidate": "grape_black_rot",
+      "true": "grape_black_rot",
+      "improved": true
+    },
+    {
+      "filename": "0796.52srusttelia.jpg",
+      "baseline": "corn_gray_leaf_spot",
+      "candidate": "corn_northern_leaf_blight",
+      "true": "corn_common_rust",
+      "improved": false
+    },
+    {
+      "filename": "100983448.jpg",
+      "baseline": "cucumber_anthracnose",
+      "candidate": "tomato_late_blight",
+      "true": "tomato_early_blight",
+      "improved": false
+    },
+    {
+      "filename": "11-40580_5.jpg",
+      "baseline": "tomato_yellow_leaf_curl_virus",
+      "candidate": "tomato_mosaic_virus",
+      "true": "tomato_yellow_leaf_curl_virus",
+      "improved": false
+    },
+    {
+      "filename": "18c.jpg",
+      "baseline": "tomato_late_blight",
+      "candidate": "potato_late_blight",
+      "true": "tomato_late_blight",
+      "improved": false
+    },
+    {
+      "filename": "2septoria-tomato.jpg",
+      "baseline": "tomato_bacterial_spot",
+      "candidate": "tomato_septoria_leaf_spot",
+      "true": "tomato_septoria_leaf_spot",
+      "improved": true
+    },
+    {
+      "filename": "3023.jpg",
+      "baseline": "potato_early_blight",
+      "candidate": "potato_late_blight",
+      "true": "potato_early_blight",
+      "improved": false
+    },
+    {
+      "filename": "393.jpg",
+      "baseline": "wheat_brown_rust",
+      "candidate": "corn_common_rust",
+      "true": "corn_common_rust",
+      "improved": true
+    },
+    {
+      "filename": "70.jpg",
+      "baseline": "tomato_late_blight",
+      "candidate": "tomato_early_blight",
+      "true": "tomato_late_blight",
+      "improved": false
+    },
+    {
+      "filename": "80104747.jpg",
+      "baseline": "wheat_brown_rust",
+      "candidate": "corn_northern_leaf_blight",
+      "true": "corn_common_rust",
+      "improved": false
+    },
+    {
+      "filename": "816.jpg",
+      "baseline": "wheat_mite",
+      "candidate": "apple_scab",
+      "true": "apple_scab",
+      "improved": true
+    },
+    {
+      "filename": "Bacterial-spot-pepper2.jpg",
+      "baseline": "chili_leaf_spot",
+      "candidate": "pepper_bacterial_spot",
+      "true": "pepper_bacterial_spot",
+      "improved": true
+    },
+    {
+      "filename": "Bacterial_spots563.jpg",
+      "baseline": "tomato_bacterial_spot",
+      "candidate": "pepper_bacterial_spot",
+      "true": "tomato_bacterial_spot",
+      "improved": false
+    },
+    {
+      "filename": "Black%20rot%20on%20foliage.jpg",
+      "baseline": "cucumber_gummy_stem_blight",
+      "candidate": "tomato_bacterial_spot",
+      "true": "grape_black_rot",
+      "improved": false
+    },
+    {
+      "filename": "CMVpepperLeafShock-copy-50QUALITY-1ge8umw.jpg",
+      "baseline": "apple_scab",
+      "candidate": "pepper_bacterial_spot",
+      "true": "pepper_bacterial_spot",
+      "improved": true
+    },
+    {
+      "filename": "D%29AlfMov.jpg",
+      "baseline": "tomato_leaf_mold",
+      "candidate": "tomato_septoria_leaf_spot",
+      "true": "tomato_mosaic_virus",
+      "improved": false
+    },
+    {
+      "filename": "E%29Tomato-late-blight-foliar.jpg",
+      "baseline": "potato_healthy",
+      "candidate": "potato_early_blight",
+      "true": "tomato_late_blight",
+      "improved": false
+    },
+    {
+      "filename": "H5w92.jpg",
+      "baseline": "tomato_late_blight",
+      "candidate": "pepper_bacterial_spot",
+      "true": "pepper_bacterial_spot",
+      "improved": true
+    },
+    {
+      "filename": "IMG_5808.jpg",
+      "baseline": "tomato_early_blight",
+      "candidate": "potato_late_blight",
+      "true": "tomato_late_blight",
+      "improved": false
+    },
+    {
+      "filename": "Shoemaker_7068.JPG.jpg",
+      "baseline": "tomato_early_blight",
+      "candidate": "potato_late_blight",
+      "true": "tomato_early_blight",
+      "improved": false
+    },
+    {
+      "filename": "Tom_Bact3.jpg",
+      "baseline": "corn_common_rust",
+      "candidate": "tomato_septoria_leaf_spot",
+      "true": "tomato_bacterial_spot",
+      "improved": false
+    },
+    {
+      "filename": "Tomato-Mosaic-1wdr2jx-300x225.jpg",
+      "baseline": "wheat_mite",
+      "candidate": "tomato_mosaic_virus",
+      "true": "tomato_mosaic_virus",
+      "improved": true
+    },
+    {
+      "filename": "apple%20scab%20leaf.jpg",
+      "baseline": "squash_powdery_mildew",
+      "candidate": "apple_scab",
+      "true": "apple_scab",
+      "improved": true
+    },
+    {
+      "filename": "apples_apple-scab_02_thm.jpg",
+      "baseline": "apple_scab",
+      "candidate": "tomato_septoria_leaf_spot",
+      "true": "apple_scab",
+      "improved": false
+    },
+    {
+      "filename": "bacterial_leaf_spot_pepper_l.jpg",
+      "baseline": "chili_leaf_spot",
+      "candidate": "pepper_bacterial_spot",
+      "true": "pepper_bacterial_spot",
+      "improved": true
+    },
+    {
+      "filename": "black_leaf_mold_in_zina_tina.jpg",
+      "baseline": "wheat_black_rust",
+      "candidate": "potato_early_blight",
+      "true": "tomato_leaf_mold",
+      "improved": false
+    },
+    {
+      "filename": "early_blight1-150x150.jpg",
+      "baseline": "tomato_early_blight",
+      "candidate": "potato_early_blight",
+      "true": "tomato_early_blight",
+      "improved": false
+    },
+    {
+      "filename": "everystockphoto-21099455-l.jpg",
+      "baseline": "tomato_mosaic_virus",
+      "candidate": "tomato_yellow_leaf_curl_virus",
+      "true": "tomato_mosaic_virus",
+      "improved": false
+    },
+    {
+      "filename": "fungus-univ-of-minnesoeta.jpg",
+      "baseline": "tomato_early_blight",
+      "candidate": "tomato_late_blight",
+      "true": "tomato_leaf_mold",
+      "improved": false
+    },
+    {
+      "filename": "glyphosate.jpg",
+      "baseline": "chili_yellowish",
+      "candidate": "tomato_yellow_leaf_curl_virus",
+      "true": "tomato_yellow_leaf_curl_virus",
+      "improved": true
+    },
+    {
+      "filename": "irish-blight-symptoms-on-potato-leaves-atmf8b.jpg",
+      "baseline": "apple_scab",
+      "candidate": "potato_early_blight",
+      "true": "potato_late_blight",
+      "improved": false
+    },
+    {
+      "filename": "page_2.jpg",
+      "baseline": "wheat_brown_rust",
+      "candidate": "corn_northern_leaf_blight",
+      "true": "tomato_mosaic_virus",
+      "improved": false
+    },
+    {
+      "filename": "potato-late-blight.jpg",
+      "baseline": "chili_leaf_spot",
+      "candidate": "pepper_bacterial_spot",
+      "true": "potato_late_blight",
+      "improved": false
+    },
+    {
+      "filename": "potatobd001.jpg",
+      "baseline": "potato_early_blight",
+      "candidate": "potato_late_blight",
+      "true": "potato_early_blight",
+      "improved": false
+    },
+    {
+      "filename": "powdery-mildew-erysiphe-plantani-on-young-sycamore-leaves-b774tm.jpg",
+      "baseline": "cucumber_gummy_stem_blight",
+      "candidate": "squash_powdery_mildew",
+      "true": "squash_powdery_mildew",
+      "improved": true
+    },
+    {
+      "filename": "sept4disease-019.jpg",
+      "baseline": "tomato_early_blight",
+      "candidate": "tomato_septoria_leaf_spot",
+      "true": "tomato_septoria_leaf_spot",
+      "improved": true
+    },
+    {
+      "filename": "tmv-tomato-9.jpg",
+      "baseline": "tomato_late_blight",
+      "candidate": "tomato_leaf_mold",
+      "true": "tomato_mosaic_virus",
+      "improved": false
+    },
+    {
+      "filename": "tomato_early-blight_01_zoom.jpg",
+      "baseline": "tomato_early_blight",
+      "candidate": "tomato_bacterial_spot",
+      "true": "tomato_early_blight",
+      "improved": false
+    },
+    {
+      "filename": "tomato_virus_04_zoom.jpg",
+      "baseline": "wheat_healthy",
+      "candidate": "tomato_late_blight",
+      "true": "tomato_mosaic_virus",
+      "improved": false
+    },
+    {
+      "filename": "tylcv-seminar-1-638.jpg",
+      "baseline": "tomato_bacterial_spot",
+      "candidate": "tomato_late_blight",
+      "true": "tomato_yellow_leaf_curl_virus",
+      "improved": false
+    }
+  ]
+}

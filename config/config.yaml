@@ -1,0 +1,103 @@
+# ============================================================
+# Central configuration for AI Plant Disease Detector + EDM
+# All thresholds, paths, and hyperparameters live here.
+# ============================================================
+
+# ------------------------------------------------------------------
+# Paths  (relative to project root; override with absolute if needed)
+# ------------------------------------------------------------------
+paths:
+  data_merged:      data/merged          # output of data/pipeline.py
+  plantdoc_dir:     data/raw/PlantDoc    # PlantDoc OD dataset root
+  class_map:        data/class_map.json
+  plantdoc_map:     data/plantdoc_class_map.json
+  treatment_lookup: data/treatment_lookup.json
+  disease_vocab:    data/disease_vocab.json
+  confusion_pairs:  data/confusion_pairs.json
+  checkpoint_dir:   model/checkpoints
+  checkpoint_best:  model/checkpoints/best_model.pth
+  training_log:     model/training_log.json
+  eval_results:     model/eval_results.json
+  weakness_profile: edm/test_suite/weakness_profile.json
+  precomputed:      app/precomputed/demo_cases.json
+  upload_tmp:       app/uploads          # runtime temp, not committed
+
+# ------------------------------------------------------------------
+# Dataset
+# ------------------------------------------------------------------
+dataset:
+  image_size: 224          # input resolution (px)
+  val_split:  0.15         # fraction of merged training data held as validation
+  num_workers: 8          # DataLoader workers
+
+# ------------------------------------------------------------------
+# Model
+# ------------------------------------------------------------------
+model:
+  backbone: mobilenet_v2
+  pretrained: true
+  dropout: 0.2
+
+# ------------------------------------------------------------------
+# Training
+# ------------------------------------------------------------------
+training:
+  epochs: 30
+  batch_size: 48           # start conservatively on RTX 3050 4 GB
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler: cosine        # cosine annealing LR
+  amp: true                # mixed precision (torch.amp)
+  seed: 42
+  early_stopping_patience: 10
+  save_every: 5
+
+# ------------------------------------------------------------------
+# Grad-CAM++
+# ------------------------------------------------------------------
+gradcam:
+  threshold: 0.20          # top-20% activation defines "hot region"
+  min_area: 100            # minimum contour area (px²) to be a hot region
+
+# ------------------------------------------------------------------
+# Inference / ExplanationJSON
+# ------------------------------------------------------------------
+inference:
+  top_k: 3
+  confidence_gap_threshold: 0.15    # pp gap (rank1-rank2) below which differential fires
+  low_confidence_threshold:  0.50   # below this → confidence_flag = "low_confidence"
+  leaf_gate_threshold:       0.08   # green pixel ratio below this → "non_leaf_input"
+  # NOTE: these hue bounds are OpenCV H-channel units (0-179), matching the
+  # SymptomTranslator's own leaf-segmentation band in edm/symptom_translator.py
+  # (lower=10, upper=90) — NOT true 0-360 degrees. LeafGate no longer divides
+  # these by 2 (see app/inference.py). Using true-degree values here would
+  # miscalibrate the gate and reject genuinely healthy dark-green leaves
+  # (verified: a saturated green pixel sits at H≈56 in OpenCV scale, which a
+  # 35-85 "degrees→/2" band of [17,42] would incorrectly exclude).
+  leaf_gate_hue_low:  25            # OpenCV H lower bound for "green" (0-179 scale)
+  leaf_gate_hue_high: 95            # OpenCV H upper bound (0-179 scale)
+  leaf_gate_sat_min:  0.20          # minimum saturation to count as green
+  leaf_gate_val_min:  0.10          # minimum value to exclude black
+
+# ------------------------------------------------------------------
+# Attention Auditor (IoU + Pointing Game)
+# ------------------------------------------------------------------
+attention_auditor:
+  iou_threshold: 0.30       # IoU below this → candidate for shortcut_learning
+  iou_boundary:  0.05       # ±0.05 around threshold → Pointing Game tie-break zone
+
+# ------------------------------------------------------------------
+# Mistake Detector — cause classification
+# Priority order: undertrained → shortcut_learning → genuinely_hard
+# ------------------------------------------------------------------
+mistake_detector:
+  undertrained_threshold: 50        # training images for true_label below this → undertrained
+
+# ------------------------------------------------------------------
+# Weakness Profiler — cause-aware priority formula
+#   shortcut_learning : priority = frequency × (1 − avg_iou)
+#   undertrained      : priority = frequency × (1 − avg_training_count/undertrained_threshold)
+#   genuinely_hard    : priority = frequency × 0.25
+# ------------------------------------------------------------------
+weakness_profiler:
+  genuinely_hard_urgency: 0.25

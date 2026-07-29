@@ -1,0 +1,143 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+venv/
+.venv/
+cambium/
+.cambium/
+
+# -----------------------------
+# Build and packaging
+# -----------------------------
+build/
+dist/
+site/
+pip-wheel-metadata/
+
+# -----------------------------
+# ML artifacts (weights/exports/checkpoints)
+# -----------------------------
+*.pth
+*.pt
+*.bin
+*.onnx
+*.tflite
+*.h5
+
+# -----------------------------
+# Data and generated outputs
+# -----------------------------
+app/uploads/
+model/training_log.json
+model/eval_results.json
+edm/test_suite/weakness_profile.json
+edm/test_suite/**/*.jpg
+edm/test_suite/**/*.jpeg
+edm/test_suite/**/*.png
+edm/test_suite/**/*.bmp
+edm/test_suite/**/*.tif
+edm/test_suite/**/*.tiff
+edm/test_suite/**/*.webp
+edm/test_suite/**/*.gif
+
+# Dataset payloads (images, archives, exports, derived sets)
+data/raw/
+data/merged/
+data/augmented_*/
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.bmp
+data/**/*.tif
+data/**/*.tiff
+data/**/*.webp
+data/**/*.gif
+data/**/*.zip
+data/**/*.tar
+data/**/*.gz
+data/**/*.7z
+data/**/*.csv
+data/**/*.tsv
+data/**/*.parquet
+data/**/*.npy
+data/**/*.npz
+data/**/*.pkl
+data/**/*.pickle
+
+# Keep important dataset logic/metadata files tracked
+!data/pipeline.py
+!data/class_map.json
+!data/plantdoc_class_map.json
+!data/disease_vocab.json
+!data/confusion_pairs.json
+!data/treatment_lookup.json
+
+# -----------------------------
+# Node / frontend (web/)
+# -----------------------------
+web/node_modules/
+web/dist/
+web/dist-ssr/
+web/*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -----------------------------
+# Local env/config
+# -----------------------------
+.env
+.env.*
+!.env.example
+!web/.env.example
+
+# -----------------------------
+# Tooling / IDE
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# Cloudflare / Wrangler local state
+# -----------------------------
+.wrangler/
+
+# -----------------------------
+# OS / temp files
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.zip
+
+# -----------------------------
+# Flask
+# -----------------------------
+instance/
+
+# -----------------------------
+# Jupyter
+# -----------------------------
+.ipynb_checkpoints/

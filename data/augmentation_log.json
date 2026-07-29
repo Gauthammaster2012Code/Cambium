@@ -1,0 +1,75 @@
+{
+  "data_dir": "D:\\Robotics-Project\\Project AI Plant Disease Detector\\data\\processed\\PlantDoc_train",
+  "output_dir": "D:\\Robotics-Project\\Project AI Plant Disease Detector\\data\\processed\\PlantDoc_train_augmented",
+  "multiplier": 5,
+  "img_size": 256,
+  "seed": 42,
+  "total_originals": 1487,
+  "total_generated": 7435,
+  "per_class": {
+    "apple_scab": {
+      "originals": 83,
+      "generated": 415
+    },
+    "corn_common_rust": {
+      "originals": 106,
+      "generated": 530
+    },
+    "corn_gray_leaf_spot": {
+      "originals": 61,
+      "generated": 305
+    },
+    "corn_northern_leaf_blight": {
+      "originals": 178,
+      "generated": 890
+    },
+    "grape_black_rot": {
+      "originals": 56,
+      "generated": 280
+    },
+    "pepper_bacterial_spot": {
+      "originals": 62,
+      "generated": 310
+    },
+    "potato_early_blight": {
+      "originals": 105,
+      "generated": 525
+    },
+    "potato_late_blight": {
+      "originals": 95,
+      "generated": 475
+    },
+    "squash_powdery_mildew": {
+      "originals": 124,
+      "generated": 620
+    },
+    "tomato_bacterial_spot": {
+      "originals": 104,
+      "generated": 520
+    },
+    "tomato_early_blight": {
+      "originals": 76,
+      "generated": 380
+    },
+    "tomato_late_blight": {
+      "originals": 100,
+      "generated": 500
+    },
+    "tomato_leaf_mold": {
+      "originals": 85,
+      "generated": 425
+    },
+    "tomato_mosaic_virus": {
+      "originals": 45,
+      "generated": 225
+    },
+    "tomato_septoria_leaf_spot": {
+      "originals": 138,
+      "generated": 690
+    },
+    "tomato_yellow_leaf_curl_virus": {
+      "originals": 69,
+      "generated": 345
+    }
+  }
+}
